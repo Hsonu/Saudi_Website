@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %></title>
+  <meta name="description" content="Meet the management and executive leadership team at Al Ajzl Group in Saudi Arabia.">
+  
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/navbar.css">
+  <link rel="stylesheet" href="/css/team.css">
+  <link rel="stylesheet" href="/css/footer.css">
+  <link rel="stylesheet" href="/css/animations.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <%- include('partials/loader.html') %>
+  <%- include('partials/navbar.html') %>
+
+  <!-- Page Banner -->
+  <section class="page-banner">
+    <div class="container">
+      <div class="page-banner-content">
+        <h1 class="fade-up">Leadership Team</h1>
+        <div class="breadcrumb fade-up">
+          <a href="/">Home</a>
+          <span>/</span>
+          <span>Team</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Grid Section -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="team-grid stagger-children">
+        <!-- Team 1 -->
+        <div class="glass-card team-card">
+          <div class="team-card-image">
+            <img src="/images/team/turki.png" alt="Turki Athel" style="width:100%; height:100%; object-fit:cover;">
+          </div>
+          <h4>Turki Athel</h4>
+          <div class="team-designation">Chairman</div>
+          <div class="team-social">
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <!-- Team 2 -->
+        <div class="glass-card team-card">
+          <div class="team-card-image">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=300&h=300" alt="Mohammed Athel" style="width:100%; height:100%; object-fit:cover;">
+          </div>
+          <h4>Mohammed Athel</h4>
+          <div class="team-designation">General Manager</div>
+          <div class="team-social">
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <!-- Team 3 -->
+        <div class="glass-card team-card">
+          <div class="team-card-image">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=300&h=300" alt="Kaleem Khan" style="width:100%; height:100%; object-fit:cover;">
+          </div>
+          <h4>Kaleem Khan</h4>
+          <div class="team-designation">Operations Director</div>
+          <div class="team-social">
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <!-- Team 4 -->
+        <div class="glass-card team-card">
+          <div class="team-card-image">
+            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=300&h=300" alt="Ali" style="width:100%; height:100%; object-fit:cover;">
+          </div>
+          <h4>Ali</h4>
+          <div class="team-designation">Head - Infra & Cyber Division</div>
+          <div class="team-social">
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <!-- Team 5 -->
+        <div class="glass-card team-card">
+          <div class="team-card-image">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=300&h=300" alt="Mohammed Zain" style="width:100%; height:100%; object-fit:cover;">
+          </div>
+          <h4>Mohammed Zain</h4>
+          <div class="team-designation">Business Development Manager</div>
+          <div class="team-social">
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <%- include('partials/footer.html') %>
+  <%- include('partials/sidebar.html') %>
+  <%- include('partials/scripts.html') %>
+
+</body>
+</html>

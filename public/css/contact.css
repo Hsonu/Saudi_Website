@@ -1,0 +1,163 @@
+/* ═══════════════════════════════════════════════════════════════
+   CONTACT — Form, Info Cards, Map
+   ═══════════════════════════════════════════════════════════════ */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-3xl);
+  align-items: start;
+}
+
+/* ── Contact Form ─────────────────────────────────────────────── */
+.contact-form-wrapper {
+  padding: var(--space-2xl);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-lg);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-size: var(--fs-sm);
+  font-weight: 500;
+  color: var(--white-soft);
+  letter-spacing: 0.3px;
+}
+
+.form-group label .required {
+  color: var(--gold-primary);
+}
+
+.form-control {
+  padding: 0.9rem 1.2rem;
+  background: #f9fafb;
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-sm);
+  color: var(--white-primary);
+  font-family: var(--font-primary);
+  font-size: var(--fs-sm);
+  transition: all 0.3s;
+  outline: none;
+}
+
+.form-control::placeholder {
+  color: var(--gray-600);
+}
+
+.form-control:focus {
+  border-color: var(--gold-primary);
+  background: rgba(201, 168, 76, 0.03);
+  box-shadow: 0 0 0 3px rgba(201, 168, 76, 0.08);
+}
+
+textarea.form-control {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.contact-form .btn {
+  align-self: flex-start;
+}
+
+/* ── Contact Info ─────────────────────────────────────────────── */
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+.contact-info-card {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-lg);
+  padding: var(--space-xl);
+}
+
+.contact-info-card .icon-circle {
+  width: 56px;
+  height: 56px;
+  font-size: 1.2rem;
+}
+
+.contact-info-card h4 {
+  font-size: var(--fs-base);
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.contact-info-card p,
+.contact-info-card a {
+  font-size: var(--fs-sm);
+  color: var(--gray-500);
+  line-height: 1.6;
+}
+
+.contact-info-card a:hover {
+  color: var(--gold-primary);
+}
+
+/* ── Social Links ─────────────────────────────────────────────── */
+.contact-social {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: var(--space-md);
+}
+
+.contact-social a {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--glass-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gray-500);
+  font-size: 1rem;
+  transition: all 0.3s;
+}
+
+.contact-social a:hover {
+  border-color: var(--gold-primary);
+  color: var(--gold-primary);
+  background: rgba(201, 168, 76, 0.08);
+  transform: translateY(-3px);
+}
+
+/* ── Form Status ──────────────────────────────────────────────── */
+.form-status {
+  padding: 1rem 1.5rem;
+  border-radius: var(--radius-sm);
+  font-size: var(--fs-sm);
+  display: none;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.form-status.success {
+  display: flex;
+  background: rgba(76, 175, 80, 0.1);
+  border: 1px solid rgba(76, 175, 80, 0.2);
+  color: #81c784;
+}
+
+.form-status.error {
+  display: flex;
+  background: rgba(244, 67, 54, 0.1);
+  border: 1px solid rgba(244, 67, 54, 0.2);
+  color: #ef9a9a;
+}

@@ -1,0 +1,223 @@
+/* ═══════════════════════════════════════════════════════════════
+   RESPONSIVE STYLES — Al Ajzl Group
+   ═══════════════════════════════════════════════════════════════ */
+
+/* ── Large Screen Breakpoint (1200px) ────────────────────────── */
+@media (max-width: 1200px) {
+  :root {
+    --section-pad: clamp(3rem, 6vw, 6rem);
+  }
+  
+  .container {
+    padding: 0 var(--space-lg);
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-lg);
+  }
+
+  .grid-5 {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-lg);
+  }
+}
+
+/* ── Tablet Landscape Breakpoint (1024px) ─────────────────────── */
+@media (max-width: 1024px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-2xl);
+  }
+
+  .about-image {
+    order: -1; /* Image always on top for mobile/tablet */
+  }
+
+  .about-badge {
+    bottom: -10px;
+    right: 20px;
+    padding: 1rem 1.5rem;
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-lg);
+  }
+
+  .mvg-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+  }
+
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-lg);
+  }
+
+  .industries-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-md);
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-2xl);
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-lg);
+  }
+  
+  .stat-item::after {
+    display: none; /* hide vertical dividers on smaller screens */
+  }
+
+  .page-banner .container {
+    padding: 0 var(--space-xl);
+  }
+}
+
+/* ── Tablet Portrait Breakpoint (768px) ──────────────────────── */
+@media (max-width: 768px) {
+  :root {
+    --nav-height: 70px;
+  }
+
+  .hero-title {
+    font-size: 2.5rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .industries-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .timeline::before {
+    left: 20px; /* shift timeline line to the left edge */
+  }
+
+  .timeline-item {
+    width: 100% !important;
+    padding-left: 50px !important;
+    padding-right: 0 !important;
+    text-align: left !important;
+    margin-left: 0 !important;
+  }
+
+  .timeline-dot {
+    left: 12px !important;
+    right: auto !important;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-2xl);
+  }
+
+  .footer-brand {
+    padding-right: 0;
+  }
+
+  .about-overview-cards {
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+  }
+
+  .values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-lg);
+  }
+
+  .page-banner {
+    padding: calc(var(--nav-height) + 3.5rem) 0 3.5rem;
+  }
+
+  .page-banner h1 {
+    font-size: clamp(1.8rem, 5vw, 2.5rem);
+  }
+}
+
+/* ── Mobile Breakpoint (576px) ───────────────────────────────── */
+@media (max-width: 576px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .industries-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-features {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-bottom-content {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--space-sm);
+  }
+
+  .footer-bottom-links {
+    justify-content: center;
+  }
+
+  .preloader-logo {
+    font-size: 2rem;
+  }
+
+  .navbar-container,
+  .page-banner .container {
+    padding: 0 var(--space-md);
+  }
+
+  .page-banner {
+    padding: calc(var(--nav-height) + 2.5rem) 0 2.5rem;
+  }
+
+  .page-banner h1 {
+    font-size: clamp(1.5rem, 6vw, 2rem);
+  }
+}

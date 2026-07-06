@@ -1,0 +1,128 @@
+/* ═══════════════════════════════════════════════════════════════
+   ABOUT PAGE — Expanded About Styles
+   ═══════════════════════════════════════════════════════════════ */
+
+.about-overview-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-xl);
+  margin-top: var(--space-2xl);
+}
+
+.overview-card {
+  text-align: center;
+  padding: var(--space-2xl);
+}
+
+.overview-card .icon-circle {
+  margin: 0 auto var(--space-lg);
+}
+
+.overview-card h4 {
+  font-size: var(--fs-base);
+  font-weight: 600;
+  margin-bottom: var(--space-sm);
+}
+
+.overview-card p {
+  font-size: var(--fs-sm);
+  color: var(--gray-500);
+}
+
+/* ── Timeline ─────────────────────────────────────────────────── */
+.timeline {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: var(--space-2xl) 0;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(180deg, transparent, var(--gold-primary), transparent);
+  transform: translateX(-50%);
+}
+
+.timeline-item {
+  position: relative;
+  padding: 0 0 var(--space-3xl);
+  width: 50%;
+}
+
+.timeline-item:nth-child(odd) {
+  padding-right: var(--space-3xl);
+  text-align: right;
+}
+
+.timeline-item:nth-child(even) {
+  margin-left: 50%;
+  padding-left: var(--space-3xl);
+}
+
+.timeline-dot {
+  position: absolute;
+  top: 0;
+  width: 16px;
+  height: 16px;
+  background: var(--gold-primary);
+  border: 3px solid var(--black-primary);
+  border-radius: 50%;
+  z-index: 2;
+}
+
+.timeline-item:nth-child(odd) .timeline-dot {
+  right: -8px;
+}
+
+.timeline-item:nth-child(even) .timeline-dot {
+  left: -8px;
+}
+
+.timeline-year {
+  font-family: var(--font-heading);
+  font-size: var(--fs-xl);
+  font-weight: 800;
+  color: var(--gold-primary);
+  margin-bottom: var(--space-sm);
+}
+
+.timeline-content h4 {
+  font-size: var(--fs-base);
+  margin-bottom: var(--space-xs);
+}
+
+.timeline-content p {
+  font-size: var(--fs-sm);
+  color: var(--gray-500);
+}
+
+/* ── Values Grid ──────────────────────────────────────────────── */
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-xl);
+}
+
+.value-card {
+  text-align: center;
+  padding: var(--space-2xl) var(--space-lg);
+}
+
+.value-card .icon-circle {
+  margin: 0 auto var(--space-lg);
+  width: 60px;
+  height: 60px;
+  font-size: 1.3rem;
+}
+
+.value-card h4 {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}

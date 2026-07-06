@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %></title>
+  <meta name="description" content="Read about our clients in the Kingdom of Saudi Arabia, ranging from Aramco and SABIC to STC and Riyad Bank.">
+  
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/navbar.css">
+  <link rel="stylesheet" href="/css/footer.css">
+  <link rel="stylesheet" href="/css/animations.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <%- include('partials/loader.html') %>
+  <%- include('partials/navbar.html') %>
+
+  <!-- Page Banner -->
+  <section class="page-banner">
+    <div class="container">
+      <div class="page-banner-content">
+        <h1 class="fade-up">Our Clients</h1>
+        <div class="breadcrumb fade-up">
+          <a href="/">Home</a>
+          <span>/</span>
+          <span>Clients</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clients list -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="grid-4 stagger-children">
+        <div class="glass-card client-logo-card">
+          <img src="/images/clients/siemens.svg" alt="Siemens" loading="lazy">
+          <h4>Siemens</h4>
+        </div>
+        <div class="glass-card client-logo-card">
+          <img src="/images/clients/swcc.svg" alt="SWCC" loading="lazy">
+          <h4>SWCC</h4>
+        </div>
+        <div class="glass-card client-logo-card">
+          <img src="/images/clients/riyadhmetro.svg" alt="Riyadh Metro" loading="lazy">
+          <h4>Riyadh Metro</h4>
+        </div>
+        <div class="glass-card client-logo-card">
+          <img src="/images/clients/sabic.svg" alt="SABIC" loading="lazy">
+          <h4>SABIC</h4>
+        </div>
+        <div class="glass-card client-logo-card">
+          <img src="/images/clients/almarai.svg" alt="Almarai" loading="lazy">
+          <h4>Almarai</h4>
+        </div>
+        <div class="glass-card client-logo-card">
+          <img src="/images/clients/saudiaramco.svg" alt="Saudi Aramco" loading="lazy">
+          <h4>Saudi Aramco</h4>
+        </div>
+        <div class="glass-card client-logo-card">
+          <img src="/images/clients/fedex.svg" alt="FedEx" loading="lazy">
+          <h4>FedEx</h4>
+        </div>
+        <div class="glass-card client-logo-card">
+          <img src="/images/clients/ministryofinterior.svg" alt="Ministry of Interior KSA" loading="lazy">
+          <h4>Ministry of Interior</h4>
+        </div>
+        <div class="glass-card client-logo-card">
+          <img src="/images/clients/sodamco.svg" alt="Sodamco" loading="lazy">
+          <h4>Sodamco</h4>
+        </div>
+        <div class="glass-card client-logo-card">
+          <img src="/images/clients/kingdomcity.svg" alt="Kingdom City" loading="lazy">
+          <h4>Kingdom City</h4>
+        </div>
+        <div class="glass-card client-logo-card">
+          <img src="/images/clients/dunkindonuts.svg" alt="Dunkin' Donuts" loading="lazy">
+          <h4>Dunkin' Donuts</h4>
+        </div>
+        <div class="glass-card client-logo-card">
+          <img src="/images/clients/nayyara.svg" alt="Nayyara" loading="lazy">
+          <h4>Nayyara</h4>
+        </div>
+        <div class="glass-card client-logo-card">
+          <img src="/images/clients/alqussie.svg" alt="Al Qussie" loading="lazy">
+          <h4>Al Qussie</h4>
+        </div>
+        <div class="glass-card client-logo-card">
+          <img src="/images/clients/tokiomarine.svg" alt="Tokio Marine" loading="lazy">
+          <h4>Tokio Marine Group</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <%- include('partials/footer.html') %>
+  <%- include('partials/sidebar.html') %>
+  <%- include('partials/scripts.html') %>
+
+</body>
+</html>

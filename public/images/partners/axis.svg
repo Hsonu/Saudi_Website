@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" width="100%" height="100%">
+    <g transform="translate(10, 15)">
+      <!-- AXIS Communications Logo Concept -->
+      <text x="20" y="55" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-weight="900" font-size="34" fill="#000000" letter-spacing="-1">AXIS</text>
+      <text x="105" y="55" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-weight="300" font-size="20" fill="#666666" letter-spacing="1">COMMUNICATIONS</text>
+      <!-- Axis Yellow/Green detail dot -->
+      <circle cx="270" cy="45" r="8" fill="#e2e600" />
+      <path d="M 270 37 L 278 45 L 270 53 Z" fill="#00aeef" />
+    </g>
+  </svg>

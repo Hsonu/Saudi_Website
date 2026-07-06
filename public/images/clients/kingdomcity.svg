@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" width="100%" height="100%">
+    <g transform="translate(30, 20)">
+      <!-- Kingdom City crown logo -->
+      <path d="M 10 35 L 18 15 L 26 28 L 34 15 L 42 35 Z" fill="#b29543" />
+      <text x="55" y="38" font-family="'Times New Roman', Times, serif" font-weight="bold" font-size="26" fill="#111111" letter-spacing="1">KINGDOM CITY</text>
+    </g>
+  </svg>

@@ -1,0 +1,76 @@
+<nav class="navbar transparent" id="navbar">
+  <div class="navbar-container">
+    <a href="/" class="navbar-logo">
+      <div class="navbar-logo-icon">AJ</div>
+      <div class="navbar-logo-text">AL AJZL <span>GROUP</span></div>
+    </a>
+
+    <!-- Mobile Menu Toggle -->
+    <div class="navbar-toggle" id="navbar-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <!-- Navigation Links -->
+    <ul class="navbar-nav" id="navbar-nav">
+      <li>
+        <a href="/" class="nav-link <%= page === 'home' ? 'active' : '' %>">Home</a>
+      </li>
+      <li>
+        <a href="/about" class="nav-link <%= page === 'about' ? 'active' : '' %>">About Us</a>
+      </li>
+
+      <!-- Services Dropdown -->
+      <li class="nav-dropdown">
+        <a href="/services" class="nav-link nav-dropdown-toggle <%= page === 'services' ? 'active' : '' %>">
+          Services <i class="fas fa-chevron-down"></i>
+        </a>
+        <ul class="nav-dropdown-menu">
+          <li><a href="/services#security-infrastructure" class="nav-dropdown-item"><i class="fas fa-shield-alt"></i>
+              Security Infrastructure</a></li>
+          <li><a href="/services#cybersecurity" class="nav-dropdown-item"><i class="fas fa-user-shield"></i>
+              Cybersecurity</a></li>
+          <li><a href="/services#it-infrastructure" class="nav-dropdown-item"><i class="fas fa-network-wired"></i> IT
+              Infrastructure</a></li>
+          <li><a href="/services#cctv" class="nav-dropdown-item"><i class="fas fa-video"></i> CCTV & Surveillance</a>
+          </li>
+          <li><a href="/services#access-control" class="nav-dropdown-item"><i class="fas fa-key"></i> Access Control</a>
+          </li>
+          <li><a href="/services#networking" class="nav-dropdown-item"><i class="fas fa-project-diagram"></i> Enterprise
+              Networking</a></li>
+          <li><a href="/services#data-center" class="nav-dropdown-item"><i class="fas fa-server"></i> Data Centers</a>
+          </li>
+          <li><a href="/services#cloud-security" class="nav-dropdown-item"><i class="fas fa-cloud-sun"></i> Cloud
+              Security</a></li>
+          <li><a href="/services#iot" class="nav-dropdown-item"><i class="fas fa-microchip"></i> IoT & Automation</a>
+          </li>
+        </ul>
+      </li>
+
+      <!-- Company Dropdown -->
+      <li class="nav-dropdown">
+        <a href="#"
+          class="nav-link nav-dropdown-toggle <%= ['partners', 'clients', 'team'].includes(page) ? 'active' : '' %>">
+          Company <i class="fas fa-chevron-down"></i>
+        </a>
+        <ul class="nav-dropdown-menu">
+          <li><a href="/partners" class="nav-dropdown-item <%= page === 'partners' ? 'active' : '' %>"><i
+                class="fas fa-handshake"></i> Technology Partners</a></li>
+          <li><a href="/clients" class="nav-dropdown-item <%= page === 'clients' ? 'active' : '' %>"><i
+                class="fas fa-users"></i> Our Clients</a></li>
+          <li><a href="/team" class="nav-dropdown-item <%= page === 'team' ? 'active' : '' %>"><i
+                class="fas fa-user-friends"></i> Leadership Team</a></li>
+        </ul>
+      </li>
+
+      <li>
+        <a href="/contact" class="nav-link <%= page === 'contact' ? 'active' : '' %>">Contact</a>
+      </li>
+      <li class="navbar-cta">
+        <a href="/contact" class="btn btn-primary">Get Quotes</a>
+      </li>
+    </ul>
+  </div>
+</nav>
+<div class="nav-overlay" id="nav-overlay"></div>

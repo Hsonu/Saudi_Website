@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %></title>
+  <meta name="description" content="Read Al Ajzl Group's Privacy Policy regarding enterprise consultations and client data protection.">
+  
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/navbar.css">
+  <link rel="stylesheet" href="/css/footer.css">
+  <link rel="stylesheet" href="/css/animations.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <%- include('partials/loader.html') %>
+  <%- include('partials/navbar.html') %>
+
+  <!-- Page Banner -->
+  <section class="page-banner">
+    <div class="container">
+      <div class="page-banner-content">
+        <h1 class="fade-up">Privacy Policy</h1>
+        <div class="breadcrumb fade-up">
+          <a href="/">Home</a>
+          <span>/</span>
+          <span>Privacy</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Content -->
+  <section class="section section-dark">
+    <div class="container" style="max-width: 800px;">
+      <div class="glass-card" style="padding: 3rem;">
+        <h3 style="margin-bottom: 1.5rem;">Data Protection Policy</h3>
+        <p>Al Ajzl Group is committed to protecting the confidentiality and privacy of all client records, corporate networks schemas, and business consultation logs.</p>
+        <h4 class="mt-2 mb-1">Information Gathering</h4>
+        <p>We only collect name, email, phone numbers, and enterprise details explicitly supplied via contact portals to coordinate project evaluations and SLA support.</p>
+        <h4 class="mt-2 mb-1">Confidentiality Guarantee</h4>
+        <p>All sensitive operational diagrams, access control mapping designs, and data center structures are stored on encrypted internal databases, under strict access-control privileges.</p>
+      </div>
+    </div>
+  </section>
+
+  <%- include('partials/footer.html') %>
+  <%- include('partials/sidebar.html') %>
+  <%- include('partials/scripts.html') %>
+
+</body>
+</html>

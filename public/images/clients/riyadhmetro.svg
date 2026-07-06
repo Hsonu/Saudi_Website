@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" width="100%" height="100%">
+    <g transform="translate(20, 20)">
+      <!-- Riyadh Metro green arrows -->
+      <path d="M 5 15 L 35 35 L 5 55" fill="none" stroke="#72bf44" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 25 15 L 55 35 L 25 55" fill="none" stroke="#559e35" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="70" y="34" font-family="'Inter', sans-serif" font-weight="900" font-size="24" fill="#1b4372">riyadh metro</text>
+      <text x="70" y="48" font-family="'Inter', sans-serif" font-weight="600" font-size="12" fill="#72bf44" letter-spacing="1">قطار الرياض</text>
+    </g>
+  </svg>

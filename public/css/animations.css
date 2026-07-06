@@ -1,0 +1,288 @@
+/* ═══════════════════════════════════════════════════════════════
+   ANIMATIONS — AOS Overrides, GSAP Helpers, Keyframes
+   ═══════════════════════════════════════════════════════════════ */
+
+/* ── Fade Animations ──────────────────────────────────────────── */
+.fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s var(--ease-out);
+}
+
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-left {
+  opacity: 0;
+  transform: translateX(-40px);
+  transition: all 0.8s var(--ease-out);
+}
+
+.fade-left.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.fade-right {
+  opacity: 0;
+  transform: translateX(40px);
+  transition: all 0.8s var(--ease-out);
+}
+
+.fade-right.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.fade-in {
+  opacity: 0;
+  transition: opacity 0.8s var(--ease-out);
+}
+
+.fade-in.visible {
+  opacity: 1;
+}
+
+.scale-up {
+  opacity: 0;
+  transform: scale(0.9);
+  transition: all 0.8s var(--ease-out);
+}
+
+.scale-up.visible {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* ── Stagger Children ─────────────────────────────────────────── */
+.stagger-children>* {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s var(--ease-out);
+}
+
+.stagger-children.visible>*:nth-child(1) {
+  transition-delay: 0.05s;
+}
+
+.stagger-children.visible>*:nth-child(2) {
+  transition-delay: 0.1s;
+}
+
+.stagger-children.visible>*:nth-child(3) {
+  transition-delay: 0.15s;
+}
+
+.stagger-children.visible>*:nth-child(4) {
+  transition-delay: 0.2s;
+}
+
+.stagger-children.visible>*:nth-child(5) {
+  transition-delay: 0.25s;
+}
+
+.stagger-children.visible>*:nth-child(6) {
+  transition-delay: 0.3s;
+}
+
+.stagger-children.visible>*:nth-child(7) {
+  transition-delay: 0.35s;
+}
+
+.stagger-children.visible>*:nth-child(8) {
+  transition-delay: 0.4s;
+}
+
+.stagger-children.visible>*:nth-child(9) {
+  transition-delay: 0.45s;
+}
+
+.stagger-children.visible>*:nth-child(10) {
+  transition-delay: 0.5s;
+}
+
+.stagger-children.visible>*:nth-child(11) {
+  transition-delay: 0.55s;
+}
+
+.stagger-children.visible>*:nth-child(12) {
+  transition-delay: 0.6s;
+}
+
+.stagger-children.visible>* {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ── Text Reveal ──────────────────────────────────────────────── */
+.text-reveal {
+  overflow: hidden;
+}
+
+.text-reveal span {
+  display: inline-block;
+  transform: translateY(100%);
+  transition: transform 0.8s var(--ease-out);
+}
+
+.text-reveal.visible span {
+  transform: translateY(0);
+}
+
+/* ── Glow Pulse ───────────────────────────────────────────────── */
+@keyframes glow-breathe {
+
+  0%,
+  100% {
+    box-shadow: 0 0 20px rgba(201, 168, 76, 0.1);
+  }
+
+  50% {
+    box-shadow: 0 0 40px rgba(201, 168, 76, 0.25);
+  }
+}
+
+.glow-breathe {
+  animation: glow-breathe 3s ease-in-out infinite;
+}
+
+/* ── Rotate Animation ─────────────────────────────────────────── */
+@keyframes rotate-slow {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.rotate-slow {
+  animation: rotate-slow 30s linear infinite;
+}
+
+/* ── Shimmer Effect ───────────────────────────────────────────── */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.shimmer {
+  background: linear-gradient(90deg, transparent 25%, rgba(201, 168, 76, 0.1) 50%, transparent 75%);
+  background-size: 200% 100%;
+  animation: shimmer 3s ease-in-out infinite;
+}
+
+/* ── Counter Pop ──────────────────────────────────────────────── */
+@keyframes counter-pop {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.1);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* ── Typing Cursor ────────────────────────────────────────────── */
+@keyframes blink-cursor {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
+}
+
+.typing-cursor::after {
+  content: '|';
+  color: var(--gold-primary);
+  animation: blink-cursor 1s infinite;
+  margin-left: 2px;
+}
+
+/* ── Parallax Helpers ─────────────────────────────────────────── */
+.parallax-slow {
+  will-change: transform;
+}
+
+.parallax-medium {
+  will-change: transform;
+}
+
+/* ── Hover Lift ───────────────────────────────────────────────── */
+.hover-lift {
+  transition: transform 0.4s var(--ease-out), box-shadow 0.4s var(--ease-out);
+}
+
+.hover-lift:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-glow);
+}
+
+/* ── Border Glow ──────────────────────────────────────────────── */
+@keyframes border-glow {
+
+  0%,
+  100% {
+    border-color: rgba(201, 168, 76, 0.1);
+  }
+
+  50% {
+    border-color: rgba(201, 168, 76, 0.3);
+  }
+}
+
+.border-glow-anim {
+  animation: border-glow 3s ease-in-out infinite;
+}
+
+/* ── Line Draw ────────────────────────────────────────────────── */
+.line-draw {
+  width: 0;
+  transition: width 1s var(--ease-out);
+}
+
+.line-draw.visible {
+  width: 60px;
+}
+
+/* ── Reduced Motion ───────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .fade-up,
+  .fade-left,
+  .fade-right,
+  .fade-in,
+  .scale-up {
+    opacity: 1;
+    transform: none;
+  }
+
+  .stagger-children>* {
+    opacity: 1;
+    transform: none;
+  }
+}

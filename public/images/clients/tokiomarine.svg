@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" width="100%" height="100%">
+    <g transform="translate(15, 20)">
+      <!-- Tokio Marine blue/green globe -->
+      <circle cx="30" cy="30" r="22" fill="none" stroke="#00748e" stroke-width="4"/>
+      <path d="M 12 30 A 18 18 0 0 0 48 30 Z" fill="#00748e" opacity="0.6"/>
+      <path d="M 30 12 A 18 18 0 0 0 30 48 Z" fill="#009688" opacity="0.6"/>
+      <text x="65" y="32" font-family="'Inter', sans-serif" font-weight="900" font-size="20" fill="#002b49">TOKIO MARINE</text>
+      <text x="65" y="46" font-family="'Inter', sans-serif" font-weight="600" font-size="14" fill="#00748e">GROUP</text>
+    </g>
+  </svg>

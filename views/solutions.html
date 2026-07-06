@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>
+    <%= title %>
+  </title>
+  <meta name="description"
+    content="Discover Al Ajzl Group's specialized enterprise, critical infrastructure, and government technology integration solutions.">
+
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/navbar.css">
+  <link rel="stylesheet" href="/css/footer.css">
+  <link rel="stylesheet" href="/css/animations.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+  <%- include('partials/loader.html') %>
+    <%- include('partials/navbar.html') %>
+
+      <!-- Page Banner -->
+      <section class="page-banner">
+        <div class="container">
+          <div class="page-banner-content">
+            <h1 class="fade-up">Our Solutions</h1>
+            <div class="breadcrumb fade-up">
+              <a href="/">Home</a>
+              <span>/</span>
+              <span>Solutions</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Solutions List -->
+      <section class="section section-dark">
+        <div class="container">
+          <div class="grid-3 stagger-children">
+            <!-- Solution 1 -->
+            <div class="glass-card text-center" style="padding: 2.5rem 1.5rem;">
+              <div class="icon-circle" style="margin: 0 auto 1.5rem;"><i class="fas fa-building"></i></div>
+              <h3>Enterprise Solutions</h3>
+              <p class="mt-1" style="font-size: var(--fs-sm); line-height: 1.7;">Unified infrastructure for large office
+                hubs, including multi-tier networking, biometrics access tracking, server architecture virtualization,
+                and cloud integrations.</p>
+            </div>
+            <!-- Solution 2 -->
+            <div class="glass-card text-center" style="padding: 2.5rem 1.5rem;">
+              <div class="icon-circle" style="margin: 0 auto 1.5rem;"><i class="fas fa-landmark"></i></div>
+              <h3>Government Sectors</h3>
+              <p class="mt-1" style="font-size: var(--fs-sm); line-height: 1.7;">High-security government installations.
+                Fully compliant with all Saudi national regulatory security frameworks and civil defense requirements.
+              </p>
+            </div>
+            <!-- Solution 3 -->
+            <div class="glass-card text-center" style="padding: 2.5rem 1.5rem;">
+              <div class="icon-circle" style="margin: 0 auto 1.5rem;"><i class="fas fa-industry"></i></div>
+              <h3>Critical Infrastructure</h3>
+              <p class="mt-1" style="font-size: var(--fs-sm); line-height: 1.7;">Comprehensive safety systems for oil
+                extraction, refinery fields, and water treatment utilities matching strict High Commission for
+                Industrial Security standards.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <%- include('partials/footer.html') %>
+        <%- include('partials/sidebar.html') %>
+          <%- include('partials/scripts.html') %>
+
+</body>
+
+</html>

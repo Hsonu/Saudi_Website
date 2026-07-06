@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" width="100%" height="100%">
+    <g transform="translate(20, 20)">
+      <!-- Milestone Systems Diamond Icon -->
+      <polygon points="35,10 65,30 35,50 5,30" fill="#0066a1" opacity="0.85"/>
+      <polygon points="45,15 75,35 45,55 15,35" fill="#3b76a6" opacity="0.6"/>
+      <text x="90" y="38" font-family="'Inter', 'Poppins', sans-serif" font-weight="800" font-size="28" fill="#000000" letter-spacing="-0.5">milestone</text>
+      <text x="90" y="54" font-family="'Inter', sans-serif" font-weight="500" font-size="10" fill="#666666" letter-spacing="2">THE OPEN PLATFORM COMPANY</text>
+    </g>
+  </svg>

@@ -1,0 +1,96 @@
+/* ═══════════════════════════════════════════════════════════════
+   SERVICES — Animated Service Cards
+   ═══════════════════════════════════════════════════════════════ */
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-2xl);
+}
+
+.service-card {
+  position: relative;
+  padding: var(--space-2xl);
+  text-align: left;
+  overflow: hidden;
+}
+
+.service-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: var(--gold-gradient);
+  transition: width 0.5s var(--ease-out);
+}
+
+.service-card:hover::after {
+  width: 100%;
+}
+
+.service-card-number {
+  font-family: var(--font-heading);
+  font-size: var(--fs-5xl);
+  font-weight: 900;
+  color: rgba(201, 168, 76, 0.05);
+  position: absolute;
+  top: 0.5rem;
+  right: 1.5rem;
+  line-height: 1;
+  transition: color 0.5s;
+}
+
+.service-card:hover .service-card-number {
+  color: rgba(201, 168, 76, 0.1);
+}
+
+.service-card .icon-circle {
+  margin-bottom: var(--space-lg);
+}
+
+.service-card h3 {
+  font-size: var(--fs-lg);
+  font-weight: 700;
+  margin-bottom: var(--space-sm);
+  transition: color 0.3s;
+}
+
+.service-card:hover h3 {
+  color: var(--gold-primary);
+}
+
+.service-card p {
+  font-size: var(--fs-sm);
+  color: var(--gray-500);
+  margin-bottom: var(--space-lg);
+  line-height: 1.7;
+}
+
+.service-card .learn-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--gold-primary);
+  transition: gap 0.3s;
+}
+
+.service-card:hover .learn-more {
+  gap: 0.8rem;
+}
+
+.service-card .learn-more i {
+  font-size: 0.7rem;
+  transition: transform 0.3s;
+}
+
+.service-card:hover .learn-more i {
+  transform: translateX(4px);
+}
+
+.service-card:hover .service-img-container img {
+  transform: scale(1.08);
+}

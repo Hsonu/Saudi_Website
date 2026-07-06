@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %></title>
+  <meta name="description" content="Get in touch with Al Ajzl Group for enterprise security and technology integration solutions.">
+  
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/navbar.css">
+  <link rel="stylesheet" href="/css/contact.css">
+  <link rel="stylesheet" href="/css/footer.css">
+  <link rel="stylesheet" href="/css/animations.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <%- include('partials/loader.html') %>
+  <%- include('partials/navbar.html') %>
+
+  <!-- Page Banner -->
+  <section class="page-banner">
+    <div class="container">
+      <div class="page-banner-content">
+        <h1 class="fade-up">Contact Us</h1>
+        <div class="breadcrumb fade-up">
+          <a href="/">Home</a>
+          <span>/</span>
+          <span>Contact</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Grid -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Form -->
+        <div class="glass-card contact-form-wrapper">
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Full Name <span class="required">*</span></label>
+                <input type="text" id="contact-name" name="name" required class="form-control" placeholder="John Doe">
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Business Email <span class="required">*</span></label>
+                <input type="email" id="contact-email" name="email" required class="form-control" placeholder="name@company.com">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-phone">Phone Number</label>
+                <input type="tel" id="contact-phone" name="phone" class="form-control" placeholder="+966 50 000 0000">
+              </div>
+              <div class="form-group">
+                <label for="contact-company">Company Name</label>
+                <input type="text" id="contact-company" name="company" class="form-control" placeholder="Al Ajzl Group">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Subject <span class="required">*</span></label>
+              <input type="text" id="contact-subject" name="subject" required class="form-control" placeholder="Request for Quote">
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Your Message <span class="required">*</span></label>
+              <textarea id="contact-message" name="message" required class="form-control" placeholder="Detail your project scope and timelines..."></textarea>
+            </div>
+            <div id="form-message" class="form-status"></div>
+            <button type="submit" class="btn btn-primary">Send Inquiry <i class="fas fa-paper-plane"></i></button>
+          </form>
+        </div>
+
+        <!-- Info Sidebar -->
+        <div class="contact-info">
+          <div class="glass-card contact-info-card">
+            <div class="icon-circle"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4>Headquarters</h4>
+              <p>Riyadh, Saudi Arabia</p>
+            </div>
+          </div>
+          <div class="glass-card contact-info-card">
+            <div class="icon-circle"><i class="fas fa-phone-alt"></i></div>
+            <div>
+              <h4>Phone Support</h4>
+              <p><a href="tel:+966114610512">+966-114610512</a></p>
+            </div>
+          </div>
+          <div class="glass-card contact-info-card">
+            <div class="icon-circle"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email Support</h4>
+              <p><a href="mailto:info@alajzlgroup.com">info@alajzlgroup.com</a></p>
+            </div>
+          </div>
+          <div class="glass-card contact-info-card" style="border-color:rgba(201,168,76,0.2);">
+            <div class="icon-circle" style="color:var(--gold-primary);"><i class="fas fa-shield-halved"></i></div>
+            <div>
+              <h4>HCIS Accreditation</h4>
+              <p>Licensed provider under KSA safety commission standards for highly critical structures.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <%- include('partials/footer.html') %>
+  <%- include('partials/sidebar.html') %>
+  <%- include('partials/scripts.html') %>
+
+</body>
+</html>
